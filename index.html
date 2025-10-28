@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Layout</title>
+
+    <!-- Link to the custom stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Load Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-links">
+                <a href="#" class="nav-link nav-active">Community</a>
+                <a href="#" class="nav-link">Portfolio</a>
+                <a href="#" class="nav-link">Inspiration</a>
+                <a href="#" class="nav-link">News</a>
+                <a href="#" class="nav-link">Features</a>
+                <a href="#" class="nav-link">Jobs</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Map -->
+    <header class="hero-section world-map-bg">
+        <!-- The container is now relative for positioning the info boxes -->
+        <div class="container relative-map-container">
+
+            <!-- Info Box 1 (Top Left) -->
+            <div class="info-box box-1">
+                <i class="fas fa-user-circle fa-2x"></i>
+                <h3>Lorem Ipsum</h3>
+                <p>Nunc vitae Gittis, tellus in venes.</p>
+            </div>
+
+            <!-- Info Box 2 (Bottom Left - Featured) -->
+            <div class="info-box box-2 featured">
+                <i class="fas fa-user-circle fa-2x"></i>
+                <h3>Dolor Sit</h3>
+                <p>Pellentesque quizzes, enimnec porta.</p>
+            </div>
+
+            <!-- Info Box 3 (Top Right - Featured) -->
+            <!-- Note: Your image shows 2 orange, 2 grey. I made this one featured -->
+            <div class="info-box box-3 featured">
+                <i class="fas fa-user-circle fa-2x"></i>
+                <h3>Amet Consectetur</h3>
+                <p>Cras in mi at felis blan portitor.</p>
+            </div>
+            
+            <!-- NEW Info Box 4 (Bottom Right) -->
+            <div class="info-box box-4">
+                <i class="fas fa-user-circle fa-2x"></i>
+                <h3>Novo Incididunt</h3>
+                <p>Ut labore et dolore magna aliqua.</p>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <div class="container main-grid">
+
+            <!-- Left Column: Welcome & About -->
+            <div class="content-left">
+                <section class="welcome-section">
+                    <h2>Welcome to our website</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque quam lacus, finibus ac
+                        lacus sit amet, tempor id mi. Vivamus at mauris mollis odio pulvinar rhoncus et vel purus. Donec
+                        lacinia sagittis nisl, vel vehicula mauris luctus id. Fusce cursus vitae libero rhoncus non
+                        faucibus venenatis.
+                        <a href="#" class="view-more">view more...</a>
+                    </p>
+                </section>
+
+                <section class="about-section">
+                    <h3>About Us</h3>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque quam lacus, finibus ac
+                        lacus sit amet, tempor id mi. Vivamus at mauris mollis odio pulvinar rhoncus et vel purus. Donec
+                        lacinia sagittis nisl, vel vehicula mauris luctus id. Fusce cursus vitae libero rhoncus non
+                        faucibus venenatis.
+                    </p>
+                </section>
+            </div>
+
+            <!-- Right Column: What we do -->
+            <aside class="content-right">
+                <h2>What we do</h2>
+                <div class="what-we-do">
+                    <img src="https://placehold.co/80x80/E0E7FF/4F46E5?text=User&font=roboto" alt="User Photo"
+                        class="user-photo">
+                    <div>
+                        <p class="quote">
+                            Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id
+                            quod maxime placeat facere.
+                        </p>
+                        <p class="author">- Donec tincidunt</p>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container features-grid">
+
+            <!-- Feature 1 -->
+            <div class="feature-card">
+                <!-- Icon wrapper removed as per your image -->
+                <h4>Lorem Ipsum</h4>
+                <p>
+                    Vivamus at mauris mollis odio pulvinar rhoncus et vel purus. Donec lacinia sagittis nisl.
+                </p>
+                <div class="feature-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="feature-card">
+                 <!-- Icon wrapper removed as per your image -->
+                <h4>Dolor Sit</h4>
+                <p>
+                    Vivamus at mauris mollis odio pulvinar rhoncus et vel purus. Donec lacinia sagittis nisl.
+                </p>
+                <div class="feature-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="feature-card">
+                 <!-- Icon wrapper removed as per your image -->
+                <h4>Amet Consectetur</h4>
+                <p>
+                    Vivamus at mauris mollis odio pulvinar rhoncus et vel purus. Donec lacinia sagittis nisl.
+                </p>
+                <div class="feature-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+
+            <div class="footer-column">
+                <h5>
+                    <i class="fas fa-clock"></i> Ut tempus
+                </h5>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque quam lacus.
+                </D>
+            </div>
+
+            <div class="footer-column">
+                <h5>
+                    <i class="fas fa-folder"></i> Sed get dolor
+                </h5>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque quam lacus.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h5>
+                    <i class="fas fa-check-circle"></i> Quisque vivema
+                </h5>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque quam lacus.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h5>
+                    <i class="fas fa-thumbs-up"></i> Phasellus ac
+                </h5>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque quam lacus.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>
+

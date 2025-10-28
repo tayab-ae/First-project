@@ -1,0 +1,398 @@
+/* --- Global Styles --- */
+body {
+    font-family: 'Inter', sans-serif, system-ui;
+    margin: 0;
+    background-color: #f3f4f6; /* Previously bg-gray-100 */
+    color: #374151; /* Previously text-gray-700 */
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1152px; /* Previously max-w-6xl */
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+h2, h3, h4, h5 {
+    color: #1f2937; /* Previously text-gray-800 */
+    margin-top: 0;
+}
+
+h2 {
+    font-size: 1.875rem; /* Previously text-3xl */
+    font-weight: 300; /* Previously font-light */
+    margin-bottom: 1rem;
+}
+
+h3 {
+    font-size: 1.5rem; /* Previously text-2xl */
+    font-weight: 300; /* Previously font-light */
+    margin-bottom: 1rem;
+}
+
+h4 {
+    font-size: 1.25rem; /* Previously text-xl */
+    font-weight: 600; /* Previously font-semibold */
+    margin-bottom: 0.75rem;
+}
+
+h5 {
+    font-size: 1.125rem; /* Previously text-lg */
+    font-weight: 700; /* Previously font-bold */
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+p {
+    color: #4b5563; /* Previously text-gray-600 */
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+a {
+    color: #f59e0b; /* Previously text-amber-500 */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* --- Header Navigation --- */
+.navbar {
+    background-color: #f59e0b; /* Previously bg-amber-500 */
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Added for smaller screens */
+}
+
+.nav-link {
+    padding: 1.25rem 1.5rem;
+    color: white;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.nav-link:hover {
+    background-color: white;
+    color: #f59e0b;
+    text-decoration: none;
+}
+
+.nav-active {
+    background-color: white;
+    color: #f59e0b;
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    height: 500px;
+    padding: 3rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    box-sizing: border-box; /* Ensures padding is included in height */
+    position: relative; /* Changed from absolute to relative for content flow */
+    background-color: #2d3748; /* Dark blue-grey background */
+}
+
+.hero-section h1 {
+    font-size: 3.5rem; /* Large text */
+    font-weight: 700;
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 5; /* Below info boxes but above map */
+    width: 100%;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.world-map-bg {
+    background-image: url('./Maproom-World-Map-5-3.webp');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.relative-map-container {
+    position: relative; /* Establish positioning context for info boxes */
+    width: 100%;
+    height: 100%;
+    z-index: 1; /* Above the map background */
+}
+
+.info-box {
+    position: absolute; /* Position relative to .relative-map-container */
+    background: #4a5568; /* Dark grey */
+    padding: 1rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 180px; /* Increased width slightly */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    z-index: 10;
+}
+
+/* Speech bubble tail */
+.info-box::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    transition: border-color 0.3s ease; /* Added transition */
+}
+
+/* Default tail (for top boxes) */
+.info-box.box-1::after,
+.info-box.box-3::after {
+    border-width: 10px 10px 0 10px; /* Pointy side down */
+    bottom: -10px; /* Position the tail below the box */
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Flipped tail (for bottom boxes) */
+.info-box.box-2::after,
+.info-box.box-4::after {
+    border-width: 0 10px 10px 10px; /* Pointy side up */
+    top: -10px; /* Position tail at the top */
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+.info-box.featured {
+    background: #f59e0b; /* Orange */
+}
+
+/* Tail Colors */
+.info-box.box-1::after,
+.info-box.box-4::after {
+     border-color: #4a5568 transparent transparent transparent; /* Grey */
+}
+.info-box.box-2::after,
+.info-box.box-3::after {
+     border-color: #f59e0b transparent transparent transparent; /* Orange */
+}
+
+/* Flipped Tail Colors */
+.info-box.box-2::after {
+    border-color: transparent transparent #f59e0b transparent; /* Orange */
+}
+.info-box.box-4::after {
+    border-color: transparent transparent #4a5568 transparent; /* Grey */
+}
+
+
+.info-box .fa-2x {
+    font-size: 2em;
+    margin-bottom: 0.75rem;
+    color: white; /* Icons always white */
+}
+
+.info-box h3 {
+    font-weight: 700;
+    font-size: 1rem; /* Adjusted for smaller cards */
+    margin-bottom: 0.25rem;
+    color: white;
+}
+
+.info-box p {
+    font-size: 0.75rem; /* Adjusted for smaller cards */
+    color: white;
+    margin-bottom: 0;
+}
+
+/* --- Specific positioning for each box --- */
+/* Box 1: Top Left */
+.info-box.box-1 {
+    top: 0%;
+    left: 15%;
+}
+
+/* Box 2: Bottom Left */
+.info-box.box-2 {
+    bottom: 20%;
+    left: 25%;
+}
+
+/* Box 3: Top Right */
+.info-box.box-3 {
+    top: 0%;
+    right: 20%; /* Changed from 30% */
+}
+
+/* Box 4: Bottom Right */
+.info-box.box-4 {
+    bottom: 25%;
+    right: 10%;
+}
+
+
+/* --- Main Content Area --- */
+.main-content {
+    background-color: white;
+    padding: 4rem 1rem; /* Previously py-16 px-4 */
+}
+
+.main-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+}
+
+.content-left section {
+    margin-bottom: 2.5rem; /* Previously mb-10 */
+}
+.content-left section:last-child {
+    margin-bottom: 0;
+}
+
+
+.view-more {
+    font-weight: 500;
+}
+
+.what-we-do {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.user-photo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 4px solid #e5e7eb; /* Previously border-gray-200 */
+    flex-shrink: 0;
+}
+
+.quote {
+    font-style: italic;
+    margin-bottom: 0.75rem;
+}
+
+.author {
+    color: #6b7280; /* Previously text-gray-500 */
+    margin-top: 0.75rem;
+    margin-bottom: 0;
+}
+
+
+/* --- Features Section --- */
+.features-section {
+    background-color: #e5e7eb; /* Previously bg-gray-200 */
+    padding: 5rem 1rem; /* Previously py-20 px-4 */
+    text-align: center;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Previously shadow-md */
+}
+
+/* Icon wrapper style removed/commented out */
+/*
+.feature-icon-wrapper {
+    width: 6rem; 
+    height: 6rem; 
+    background-color: #1f2937; 
+    border-radius: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+*/
+
+.feature-card p {
+    margin-bottom: 1rem;
+}
+
+.feature-rating {
+    font-size: 1.25rem;
+    color: #facc15; /* Previously text-amber-400 */
+}
+
+.feature-rating .far {
+    color: #9ca3af; /* Previously text-gray-400 */
+}
+
+
+/* --- Footer --- */
+.footer {
+    background-color: #f59e0b; /* Previously bg-amber-500 */
+    color: white;
+    padding: 3rem 1rem; /* Previously py-12 px-4 */
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+.footer-column p {
+    color: #fef3c7; /* Previously text-amber-100 */
+    font-size: 0.875rem;
+    margin-bottom: 0;
+}
+
+
+/* --- Responsive Styles (for tablet and up) --- */
+@media (min-width: 768px) {
+    /* Info box positioning is now absolute, no grid needed */
+    
+    .main-grid {
+        grid-template-columns: 2fr 1fr; /* 2/3 and 1/3 split */
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* --- Responsive Styles (for desktop) --- */
+@media (min-width: 1024px) {
+    .footer-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
